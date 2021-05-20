@@ -1,6 +1,7 @@
 * Home page returns a list of the 50 most popular crypto tokens
 * User can click a token to (open a modal / new page) to view more detailed information about that token
 * User can click a "star" next to a token in the table to add that token to their favorites / watchlist
+* The table should display a list number, image, full name, ticker, current price, market cap, 24hr change, 7d change, graph
 * The table should display a performance graph for each token in the far right column of the table
 * A scrolling ticker should run at the top of the page that displays the 50 tokens in order with picture, ticker, current price, up/down arrow, & % change?
 * User can select and save to localStorage their preferred fiat currency (at the top of the home page)
